@@ -5,3 +5,4 @@
 // --> go on package-json change type into ->module,open terminal npm i -D nodemon [which run and save nrml react code]->change test to "dev":"nodemon src/index.js"
 // --> check on terminal ->write git status->git add .->git commit -m "setup prject files -part1"->git push->cehck github 
 // --> open terminal->write mkdir controllers,routes,models,utils,middlewares,db [it means mkdir create all these folders]
+// --> npm i -D prettier to manage alll code if there is non formating in your code always use -D because it is devdependecies
