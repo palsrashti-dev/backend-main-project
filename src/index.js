@@ -1,0 +1,4 @@
+// --> create new  mian folder name-backend-main-project inside this->open terminal->npm init it create package.json file
+// --> now create Readme.md file in main folder amd write nrml code then open terminal ->write git init->git add .->git commit -m "first inital files of backend"->git branch -M main etc. what is write in after create new repository in github
+// -->create public folder in main folder->temp folder in public->.gtikeep file in temp folder->create .env,.gitignore file in main folder->create src folder in main folder->open terminal write ni app.js,constant.js,index.js to create this files in src folder
+// --> .gitignore code can by wrtie by serch gtitnore generator wensite->srearch node->create->paste all code and remove aboe two lines only 
